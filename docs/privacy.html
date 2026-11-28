@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — OutMass</title>
-  <meta name="description" content="How OutMass collects, uses, and protects your personal data. UK GDPR, EU GDPR, and KVKK compliance details.">
+  <meta name="description" content="How OutMass collects, uses, and protects your personal data. UK GDPR and EU GDPR details.">
   <link rel="canonical" href="https://getoutmass.com/privacy.html">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -28,9 +28,10 @@
     .content table { width: 100%; border-collapse: collapse; margin: 16px 0; }
     .content th, .content td { text-align: left; padding: 10px 12px; border: 1px solid #e0e0e0; font-size: 14px; }
     .content th { background: #f8f9fb; font-weight: 600; }
+    .content .table-wrap { overflow-x: auto; }
 
     footer { padding: 28px 0; border-top: 1px solid #e8e8e8; text-align: center; font-size: 14px; color: #888; }
-    footer a { color: #666; margin: 0 12px; }
+    footer a { color: #666; margin: 0 12px; white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -45,9 +46,9 @@
 <div class="content">
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 18, 2026</p>
+    <p class="updated">Last updated: November 27, 2026</p>
 
-    <p>This Privacy Policy describes how Metis Information Technologies Ltd ("OutMass", "we", "us") collects, uses, and protects your personal data when you use the OutMass Chrome extension and related services. We are committed to protecting your privacy and complying with the UK GDPR, the EU General Data Protection Regulation (GDPR), and other applicable data protection laws.</p>
+    <p>This Privacy Policy describes how Metis Information Technologies Ltd ("OutMass", "we", "us") collects, uses, and protects your personal data when you use the OutMass browser extension and related services. We are committed to protecting your privacy and complying with the UK GDPR, the EU General Data Protection Regulation (GDPR), and other applicable data protection laws.</p>
 
     <h2>1. Data Controller</h2>
     <p><strong>Metis Information Technologies Ltd</strong><br>
@@ -55,25 +56,34 @@
     Company number: 17114932<br>
     Registered office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br>
     Email: <a href="mailto:support@getoutmass.com">support@getoutmass.com</a></p>
+    <p>We are the controller of the personal data this policy describes about you as an OutMass user and as a visitor to our website. When you bring other people's personal data into OutMass — your recipient lists, the content of your emails, and the addresses a Team owner adds — you are the controller of that data, and we process it for you as your processor under our <a href="dpa.html">Data Processing Agreement</a>. The providers we use for it are listed on our <a href="subprocessors.html">Sub-processors</a> page.</p>
 
     <h2>2. Data We Collect</h2>
 
+    <div class="table-wrap">
     <table>
       <thead>
         <tr><th>Data Type</th><th>Purpose</th><th>Legal Basis</th></tr>
       </thead>
       <tbody>
-        <tr><td>Name and email address (your account)</td><td>Account creation, communication</td><td>Contract performance</td></tr>
-        <tr><td>Microsoft OAuth tokens</td><td>Sending emails via Graph API</td><td>Contract performance</td></tr>
-        <tr><td>Campaign content you author (subject lines and body text)</td><td>Rendering and sending the campaign, merge-tag personalization, performance reports; preventing abuse of the Service (see Section 3)</td><td>Contract performance; legitimate interest (abuse prevention)</td></tr>
-        <tr><td>Recipient list you upload (email addresses, names, custom CSV columns)</td><td>Sending the campaign to the people you chose, merge-tag personalization, unsubscribe handling; suggesting how a CSV file is encoded (when the panel cannot tell, it sends the start of the file, up to 64 KB, to our server, which reads it in memory and keeps nothing)</td><td>Contract performance</td></tr>
+        <tr><td>Name and email address (your account), your Microsoft account ID, and for work or school accounts your organisation's Microsoft tenant ID</td><td>Account creation, sign-in, communication; recognising your organisation when Team plan addresses are checked</td><td>Contract performance</td></tr>
+        <tr><td>Sender details you enter in Settings (name, position, company, phone number, logo link)</td><td>Used in the emails you send, where you insert them; the AI writer also uses your name, position and company</td><td>Contract performance</td></tr>
+        <tr><td>Account settings and activity (time zone, language, last sign-in and activity, extension version)</td><td>Running the Service at your times and in your language, support, and reminders when an account has not been used for a while</td><td>Contract performance; legitimate interest (reminders)</td></tr>
+        <tr><td>Microsoft OAuth tokens</td><td>Sending emails via Graph API; when a Team owner adds your address, checking with Microsoft that it is yours (see the Team plan row)</td><td>Contract performance; for the Team plan check, as stated in the Team plan row</td></tr>
+        <tr><td>Campaign content you author (subject lines and body text)</td><td>Rendering and sending the campaign, merge-tag personalization, performance reports; preventing abuse of the Service (see Section 3)</td><td>For sending and reporting, we act as your processor (see our <a href="dpa.html#roles">Data Processing Agreement</a>); abuse checks are our own purpose as controller, to enforce our Terms, limited to what the check needs: our legitimate interest (GDPR Art. 6(1)(f))</td></tr>
+        <tr><td>Recipient list you upload (email addresses, names, custom CSV columns)</td><td>Sending the campaign to the people you chose, merge-tag personalization, unsubscribe handling; suggesting how a CSV file is encoded (when the panel cannot tell, it sends the start of the file, up to 64 KB, to our server, which reads it in memory and keeps nothing)</td><td>We act as your processor; you are the controller and decide the legal basis (see our <a href="dpa.html#roles">Data Processing Agreement</a>)</td></tr>
         <tr><td>Campaign metadata (send times, recipient counts, status)</td><td>Campaign management, analytics</td><td>Contract performance</td></tr>
-        <tr><td>Email open and click events</td><td>Tracking and reporting</td><td>Legitimate interest</td></tr>
-        <tr><td>Usage statistics (features used, session duration)</td><td>Product improvement</td><td>Legitimate interest</td></tr>
-        <tr><td>Payment information</td><td>Subscription billing (processed by Stripe — card details never touch our servers)</td><td>Contract performance</td></tr>
+        <tr id="tracking"><td>Open, click and reply events from your recipients: the time, and for opens and clicks the IP address and browser string (user agent) of the request</td><td>Tracking and reporting. The IP address and browser string are kept to help tell automated mail scanners, which open emails and follow links by themselves, apart from people; a nightly job removes them once they are 30 days old, and the counts and times stay</td><td>We act as your processor (see our <a href="dpa.html#roles">Data Processing Agreement</a>)</td></tr>
+        <tr><td>Usage events (which features you use, extension version, browser, operating system, language), linked to your account email once you sign in; error reports from the extension and our servers (error messages and technical details)</td><td>Product improvement and fixing errors</td><td>Legitimate interest</td></tr>
+        <tr><td>Feedback you send from the extension: your message, your browser string and extension version, and, if you are signed in, your account email address, which the extension adds by itself so we can reply</td><td>Understanding problems, and replying to you</td><td>Legitimate interest</td></tr>
+        <tr><td>The page shown when you uninstall OutMass: what it records when it opens (your browser string, the extension version, how far you had got with OutMass, the page language and a random ID for that visit), and, if you send it, the reason you chose and what you write</td><td>Understanding why people leave, and improving OutMass</td><td>Legitimate interest</td></tr>
+        <tr><td>Payment information</td><td>Subscription billing (processed by Stripe — card details never touch our servers). We keep your plan and your Stripe customer and subscription IDs</td><td>Contract performance</td></tr>
+        <tr><td>Security and audit records (see Section 8)</td><td>Fraud prevention, security, answering abuse complaints, legal defence</td><td>Legitimate interest (GDPR Art. 6(1)(f))</td></tr>
         <tr id="signin-help"><td>What you write when asking for help signing in and the email address you give (both optional; at least one of the two), with the answers you chose and technical details of your attempts (browser and version, which Outlook you use, language, extension version, the kinds of errors)</td><td>Understanding and fixing that sign-in problem, and replying to you if you gave an address</td><td>Your request, before any account exists (steps prior to a contract, GDPR Art. 6(1)(b))</td></tr>
+        <tr id="team"><td>Team plan: the email addresses a team owner adds, including those of people who do not use OutMass yet; whether each person has signed in, and whether Microsoft confirmed that the address is theirs (the owner sees both for each person on the team); and the owner's email address, which each member sees. If an added address already belongs to an OutMass account, we may link that account to the team and, for a work or school account, check with Microsoft, using that account's stored sign-in, that the address is theirs</td><td>Giving each person on the team the seat the owner pays for, showing the owner who is on the team, and showing each member who the team's owner is (see Section 8 for how long the addresses are kept)</td><td>For the addresses an owner adds, the owner is the controller and we act as the owner's processor (see our <a href="dpa.html#roles">Data Processing Agreement</a>) until that person signs in to OutMass; from then on, they are an OutMass user like any other (first row). We do not email the people an owner adds to tell them they were added; the owner tells them. If you already have an OutMass account and an owner adds your address, linking your account to the team and checking it with Microsoft: our legitimate interest in giving a seat only to the person who holds that address (GDPR Art. 6(1)(f)). You can leave the team in the panel (Account tab → Leave team), or ask us. For the owner's own address: contract performance with the team owner (GDPR Art. 6(1)(b))</td></tr>
       </tbody>
     </table>
+    </div>
 
     <h2>3. Data We Do NOT Collect</h2>
     <ul>
@@ -93,12 +103,12 @@
     <p>When you sign in with Microsoft, we request the following permissions:</p>
     <ul>
       <li><strong>Mail.Send</strong> — to send emails on your behalf via Microsoft Graph API</li>
-      <li><strong>User.Read</strong> — your name and email address, to set up your OutMass account</li>
+      <li><strong>User.Read</strong> — your name and email address, to set up your OutMass account. For work or school accounts we also read your organisation's Microsoft tenant ID and its verified domains, which we use to check Team plan addresses.</li>
       <li><strong>offline_access</strong> — so scheduled emails and follow-ups can still be sent when Outlook is closed</li>
-      <li><strong>Mail.Read</strong> (optional) — requested when you turn on reply detection, so follow-ups stop for people who already replied. It reads only the sender, time and conversation of incoming mail. Versions of the extension older than 0.3.0 ask for it at sign-in.</li>
-      <li><strong>Files.Read.All / Files.ReadWrite</strong> (optional) — only requested if you opt into the OneDrive attachment feature. We use these scopes <em>solely</em> to read the metadata of files you explicitly select in the OneDrive picker and to generate anonymous "view" sharing links for those files. We never download, browse, modify, or read the contents of your OneDrive files. The sharing links live in your own OneDrive — they are not stored on OutMass servers.</li>
+      <li><strong>Mail.Read</strong> (optional) — requested when you turn on reply detection, so follow-ups stop for people who already replied. It reads only the sender and time of the messages in your Inbox, back to your earliest unanswered campaign email and at most 30 days, and we keep only whether and when one of your recipients replied. Versions of the extension older than 0.3.0 ask for it at sign-in.</li>
+      <li><strong>Files.Read.All / Files.ReadWrite</strong> (optional) — only requested if you opt into the OneDrive attachment feature. We use these scopes <em>solely</em> to list your OneDrive folders and files in the picker when you open it, to read the details of the files you select, and to create anonymous "view" sharing links for those files. We never download, modify, or read the contents of your OneDrive files. The sharing links are created in your own OneDrive; we store each link and file name with your campaign so they can go into your emails.</li>
     </ul>
-    <p>OAuth access tokens are stored securely and are never shared with third parties. You can revoke access at any time, as described in <a href="#your-mailbox">Section 5</a>. The OneDrive scopes are optional — if you never use the OneDrive attachment feature, they are never requested.</p>
+    <p>Your Microsoft tokens are stored in our database, which our database provider encrypts at rest, and only our servers use them. They are never shared with third parties. You can revoke access at any time, as described in <a href="#your-mailbox">Section 5</a>. The OneDrive scopes are optional — if you never use the OneDrive attachment feature, they are never requested.</p>
 
     <h2 id="your-mailbox">5. Your mailbox: what OutMass sends, and how to stop it</h2>
     <p><strong>From your mailbox, OutMass sends only what you create.</strong> Every campaign email goes out from your own Outlook account: the campaigns you write, to the recipients you upload, when you press Send or at the time you schedule, plus the follow-ups and A/B tests you add to them. Scheduled, daily-paced and follow-up emails go out later without another click, because that is what you set them up to do. A campaign that stopped at your monthly limit continues after your reset, unless it has waited long enough that we email you to ask first.</p>
@@ -106,7 +116,7 @@
     <p><strong>You can stop it.</strong></p>
     <ul>
       <li><em>One campaign:</em> Reports → open the campaign → Stop campaign. If the campaign has finished and only its follow-up is waiting, use Stop follow-up there instead. Emails already sent cannot be un-sent.</li>
-      <li><em>Everything:</em> Account → Danger Zone → Delete my account. Your campaigns and your Microsoft authorization are deleted. On a paid plan, cancel your subscription first; to have your account deleted before the plan ends, email <a href="mailto:support@getoutmass.com">support@getoutmass.com</a>.</li>
+      <li><em>Everything:</em> Account → Danger Zone → Delete my account. Your campaigns and your Microsoft authorization are deleted. A paid plan, or a Team you own, blocks deletion until it ends: first cancel it in the Account tab (Manage Subscription; for a Team, Change seats or billing). You can delete the account once the paid period has ended; to have it deleted sooner, email <a href="mailto:support@getoutmass.com">support@getoutmass.com</a>.</li>
       <li><em>At Microsoft:</em> remove OutMass at <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> (Outlook.com and Hotmail) or <a href="https://myapplications.microsoft.com/">myapplications.microsoft.com</a> (work or school accounts). If your IT administrator approved OutMass for your organization, only they can remove that approval. Once Microsoft has applied it, OutMass can no longer send from your account; if you sign in to OutMass again, campaigns that were waiting to send can continue.</li>
     </ul>
     <p>Signing out of OutMass or removing it from your browser does not cancel campaigns you have already scheduled. Stop them in Reports first.</p>
@@ -123,20 +133,21 @@
     </ul>
 
     <h2>7. Third-Party Services</h2>
-    <p>We use the following third-party services that may process your data:</p>
+    <p>We use the following third-party services that may process your data. Those that can also handle the data you bring into OutMass (recipient lists, email content, team addresses) are listed, with where they process it and the transfer safeguard for each, on our <a href="subprocessors.html">Sub-processors</a> page.</p>
     <ul>
-      <li><strong>Supabase</strong> — Database hosting (PostgreSQL)</li>
-      <li><strong>Stripe</strong> — Payment processing</li>
-      <li><strong>Upstash</strong> — Redis queue for email scheduling</li>
-      <li><strong>Microsoft Graph API</strong> — Email sending</li>
-      <li><strong>PostHog</strong> — Anonymous product analytics and error tracking</li>
-      <li><strong>MailerSend</strong> — Transactional email (for example the welcome email and notices about your account and campaigns)</li>
-      <li><strong>Telegram</strong> — Internal notifications to our team, such as feedback you send us from the extension (including the email address you give with it)</li>
-      <li><strong>Anthropic</strong> — The AI email writer (Pro plan): it receives the prompt you type and the sender name, position and company from your Settings</li>
-      <li><strong>Railway</strong> — Hosting for our application servers</li>
-      <li><strong>Cloudflare</strong> — Network and secure connection (TLS) for our API</li>
+      <li><strong>Supabase</strong> — Database hosting (PostgreSQL), in AWS's Frankfurt region</li>
+      <li><strong>Railway</strong> — Hosting for our application servers, in its EU West region (Amsterdam), and their server logs</li>
+      <li><strong>Cloudflare</strong> — Sits in front of our API (api.getoutmass.com) and terminates the secure (TLS) connection, so it handles the content of every request to our API through that address: what the extension sends, and the requests made when your recipients open your emails, click links or unsubscribe. Cloudflare also forwards email sent to support@getoutmass.com to our support mailbox (Email Routing)</li>
+      <li><strong>Upstash</strong> — Redis queue for scheduled and background jobs, in AWS's Frankfurt region. Jobs carry record IDs</li>
+      <li><strong>Microsoft Graph API</strong> — Email sending from your own Microsoft account, which is your mailbox provider (Section 4)</li>
+      <li><strong>PostHog</strong> (Cloud EU, Frankfurt) — Product analytics and error tracking. This is not anonymous: once you sign in, your usage events are linked to your email address (see below)</li>
+      <li><strong>Stripe</strong> — Payment processing. It receives your account email, your plan and seat count, and our account ID for you; card details go to Stripe directly</li>
+      <li><strong>MailerSend</strong> — Transactional email (for example the welcome email and notices about your account and campaigns), and the feedback you send from the extension, which reaches our support inbox through it</li>
+      <li><strong>Telegram</strong> — Instant internal notifications to our team, for example that an account was created or that feedback arrived. Telegram offers no data processing agreement, so these notifications contain no email address and no text you wrote. They name an account by the domain of its email address (shown as …@example.com) and by internal identifiers: our account reference and, in some billing or Microsoft alerts, the account's ID at Stripe or Microsoft</li>
+      <li><strong>Anthropic</strong> — The AI email writer (Pro plan): it receives the prompt you type, the tone and language you choose, and the sender name, position and company from your Settings, never your recipient lists. We do not store the prompt or the result. Anthropic deletes them within 30 days, except where it must keep them longer (for example to enforce its usage policy), and does not use them to train its models by default</li>
+      <li><strong>GitHub Pages</strong> — Hosts this website (getoutmass.com). Like any web host, GitHub's servers receive visitors' IP address and browser details. Our site has no analytics script and sets no cookies; the one page that sends us something about a visit is described in Section 10</li>
+      <li><strong>Microsoft Outlook.com</strong> — Our support mailbox. Email sent to support@getoutmass.com is forwarded by Cloudflare and received and kept in a Microsoft Outlook.com mailbox. Copies (BCC) of some emails we send you also go there, so we can follow up: requests to reconnect your account, quota and plan-change notices, the notice that we found an existing OutMass account at your address, and the confirmation of an account deletion. It is a Microsoft account of the kind made for individuals, which comes with no data processing agreement. Please send us only what a request needs, and never a recipient list: anything you send is kept in this mailbox</li>
     </ul>
-    <p>Each service operates under their own privacy policies and data protection agreements.</p>
 
     <p>
       If you ask for help signing in, what you write and the address you give
@@ -152,62 +163,88 @@
     </p>
 
     <p>
-      We collect anonymous usage telemetry through our extension to understand
-      how features are used and where users encounter friction. These events
-      contain no personal information beyond the email address you signed in
-      with (used to associate pre-signin and post-signin activity in our
-      analytics) — only event names (e.g. <em>sidebar_opened</em>,
-      <em>send_completed</em>) and technical metadata (extension version,
-      browser, operating system, language). The anonymous ID linking these
-      events is generated locally by your browser. Once you sign in, the
-      anonymous ID is associated with your account email so we can measure
-      end-to-end product usage. Telemetry is processed by our analytics
-      provider (PostHog).
+      Our extension and our servers send usage events to our analytics
+      provider (PostHog), so we can see how features are used and where users
+      encounter friction. Before you sign in, the extension's events carry a
+      random ID generated by your browser. Once you sign in, that ID is
+      associated with your account email, and most events our servers record
+      about your account (for example sign-ins, sends and billing) are keyed
+      by that address; a few are keyed by your account ID instead. The events
+      hold event names (e.g.
+      <em>sidebar_opened</em>, <em>send_completed</em>), technical metadata
+      (extension version, browser, operating system, language), counts and
+      plan names. PostHog receives your IP address with each request the
+      extension makes to it. Error reports from the extension and from our
+      servers go to PostHog too; an error message can contain fragments of the
+      data that was being processed when the error happened. Feedback you send
+      from the extension, and what you write on the page shown when you
+      uninstall OutMass (up to 1,000 characters, with your browser string),
+      are stored there as well, and so is the record that the uninstall page
+      was opened (Section 10). Section 8 says how these events are deleted
+      when you delete your account.
     </p>
 
     <h2>8. Data Retention</h2>
     <ul>
-      <li>Account data is retained while your account is active.</li>
-      <li>Campaign metadata is retained for 12 months after creation.</li>
-      <li>Tracking data (opens, clicks) is retained for 6 months.</li>
-      <li>Upon account deletion, all personal data is removed within 30 days.</li>
+      <li>Account data is retained while your account is active. Section 9 says what deleting your account removes and what it keeps.</li>
+      <li>Campaigns, recipient lists, email content, and open, click and reply results are kept while your account exists, and deleted at once when you delete it. To have a single campaign's data deleted sooner, email <a href="mailto:support@getoutmass.com">support@getoutmass.com</a>.</li>
+      <li>Your recipients' IP address and browser string, recorded with each open and click, are removed by a nightly job once they are 30 days old. The open and click counts and times stay.</li>
+      <li>Team plan: an address an owner adds is kept while that person is on the team. When the owner removes them, they leave, or the team ends, the address is erased from our database 30 days later. When a person deletes their OutMass account, every team entry linked to their account (they signed in with that address and Microsoft confirmed it) is erased at once, including on teams they have left or been removed from and teams that have ended. An entry a team owner typed in that was never linked to their account stays on that owner's team until the owner removes it, and is then erased 30 days later. If the owner deletes their own account after the team has ended, the team's records go with it. The audit log (below) keeps only a one-way hash of the address with each addition, removal and departure, and once a day for each address an owner tried to add that was already on another team.</li>
       <li>Sign-in help requests are deleted from our database within 30 days of being sent, or as soon as you sign in with that address, whichever comes first. The copy of what you wrote in the daily summary email in our support inbox is kept like support email (below).</li>
-      <li>Support email conversations are kept for up to 24 months after the last message, or deleted sooner on request.</li>
-      <li><strong>Audit log.</strong> For fraud prevention, legal defence, and compliance with the Turkish Tax Procedure Law (VUK) and equivalent UK/EU obligations, we retain a limited record of account activity for <strong>5 years</strong>. These records contain: a one-way SHA-256 hash of your email address, the type of action (login, campaign creation, send trigger, account deletion, etc.), a timestamp, and the IP address from which the action originated. IP addresses are <strong>anonymised to /24 (IPv4) or /48 (IPv6) after 12 months</strong> as an additional data-minimisation measure. These records do <strong>not</strong> contain email content, recipient addresses, or campaign bodies. This processing is based on our legitimate interest (GDPR Art. 6(1)(f)) and legal obligations (GDPR Art. 6(1)(c)) and overrides the right to erasure under GDPR Art. 17(3).</li>
+      <li>Usage events linked to your account are kept in PostHog while your account exists. When you delete your account, we put your email address and account ID in a deletion queue in our database. A job that runs every hour then deletes every PostHog person record keyed by that address or that account ID, usually within about an hour and a half of the deletion. PostHog deletes those records' events in its own batches, which it runs at off-peak times (at weekends), so the events go some days later; <a href="https://posthog.com/docs/privacy/data-deletion">PostHog describes this here</a>. Copies in PostHog's backups stay until those backups expire, which PostHog puts at about two weeks for event data and about 12 months for the data it keeps in its Postgres database.</li>
+      <li>The deletion queue entry, with your address, is removed once PostHog confirms the deletion, and after 30 days at most; if PostHog has not confirmed by then, we are alerted. If another OutMass account uses the same email address when the job runs, we delete only the records keyed by the deleted account's ID, because the records keyed by the address also belong to that other account.</li>
+      <li>An OutMass extension left in another browser where you signed in can keep sending usage events under your address after the deletion, even if you signed out of it. Remove OutMass from every other browser before you delete your account (Section 9). If you have already deleted your account and OutMass is still installed in another browser, remove it there.</li>
+      <li>Error reports, and what the uninstall page records, are not linked to an account, so account deletion does not remove them.</li>
+      <li>Server logs are kept by our hosting provider (Railway) for up to 30 days. They can include your account email address, part of the feedback you send, and the details of errors.</li>
+      <li>Support email conversations, and the copies of our emails to you described in Section 7, are kept in our support mailbox at Outlook.com as long as we need them to handle your request and any follow-up, and are deleted on request.</li>
+      <li><strong>Audit log.</strong> For fraud prevention, answering abuse complaints and legal defence, we retain a limited record of account activity for <strong>5 years</strong>, and then delete it. These records contain: a one-way SHA-256 hash of your email address, the type of action (login, campaign creation, send trigger, account deletion, etc.), a timestamp, the IP address and browser string from which the action originated, and details of the action, such as your Microsoft account ID, your plan and the permissions you granted. IP addresses are <strong>shortened to their /24 (IPv4) or /48 (IPv6) network after 12 months</strong> as an additional data-minimisation measure. These records do <strong>not</strong> contain email content, campaign bodies, or recipient addresses in readable form. A hash cannot be turned back into an address, but anyone who already has an address can check it against the hash, so we treat these hashes as personal data. This processing is based on our legitimate interest in preventing fraud and abuse and in defending legal claims (GDPR Art. 6(1)(f)). The right to erasure does not apply to these records to the extent they are needed to establish, exercise or defend legal claims (GDPR Art. 17(3)(e)).</li>
+      <li><strong>Recipient hashes in the audit log.</strong> For each email sent, the audit log also holds a one-way hash of each recipient's address and of the subject line. We keep these for our own purposes, as controller: to answer abuse complaints (for example, whether OutMass ever sent email to a given address) and for legal defence. Each is deleted with its record, 5 years after it was written, so these hashes can outlive your account by up to 5 years. A recipient can ask us about them directly (Section 9).</li>
+      <li><strong>OneDrive files in the audit log.</strong> When you attach a OneDrive file, the audit log records a hash of its name, never the name itself.</li>
+      <li><strong>Archive record.</strong> When you delete your account, we keep a short record of it: the record's own archive ID, the ID your account had, a one-way hash of your email address, when the account was created and deleted, the plan it had, its usage totals (emails sent and campaigns), its Stripe customer ID, and the reason for deletion. We keep it to answer billing disputes and tax questions about the account, and delete it 5 years after the account was deleted.</li>
+      <li>If we gave you a free or discounted plan, we remove your email address from our record of that grant when you delete your account. If that step fails, our hourly deletion job, or we by hand, remove it within days. The record of the grant is then kept without your address.</li>
+      <li>Your billing record at Stripe (customer record, invoices and payments) is kept by Stripe under its own obligations. Deleting your OutMass account does not delete it.</li>
     </ul>
 
     <h2>9. Your Rights (GDPR)</h2>
-    <p>If you are located in the United Kingdom, European Economic Area (EEA), or Turkey, you have the following rights:</p>
+    <p>Wherever you are, you have these rights over the personal data we hold about you:</p>
     <ul>
       <li><strong>Access</strong> — Request a copy of your personal data</li>
       <li><strong>Rectification</strong> — Request correction of inaccurate data</li>
-      <li><strong>Erasure</strong> — Request deletion of your data ("right to be forgotten"). You can delete your account yourself at any time from <em>OutMass sidebar → Account tab → Danger Zone</em>. Deletion removes all personal data and content immediately; only the anonymised audit record described in Section 8 is retained, for fraud prevention and legal compliance.</li>
+      <li><strong>Erasure</strong> — Request deletion of your data ("right to be forgotten"). You can delete your account yourself from <em>OutMass sidebar → Account tab → Danger Zone</em>. A paid plan, or a Team you own, blocks deletion until it ends: first cancel it in the Account tab (Manage Subscription; for a Team, Change seats or billing), then delete the account once the paid period has ended, or email us to have it deleted sooner. Before you delete it, remove OutMass from every other browser where you signed in to it: an extension left there can keep sending usage events under your address, even if you signed out of it. Deletion removes at once your account, your Microsoft tokens, your campaigns, recipient lists, email content, tracking results, templates and follow-ups, the Teams you own, and the team entries linked to your account. It also removes your email address from any record of a free plan we gave you (if that step fails, it is done within days; Section 8), and starts the deletion of your usage data in PostHog (Section 8). Deleted data leaves our database provider's backups within 7 days. Deletion keeps, for the reasons given in Section 8: the audit log, including the hashes of your recipients' addresses (each record for 5 years), the archive record (5 years), your billing record at Stripe, our support email with you, server logs until they expire, and the deletion queue entry until PostHog confirms the deletion (30 days at most). Your permission for OutMass at Microsoft stays until you remove it there (Section 5).</li>
       <li><strong>Portability</strong> — Request your data in a portable format</li>
       <li><strong>Restriction</strong> — Request restriction of processing</li>
       <li><strong>Objection</strong> — Object to processing based on legitimate interest</li>
+      <li><strong>Complaint</strong> — Complain to the UK Information Commissioner's Office (<a href="https://ico.org.uk/">ico.org.uk</a>). If you are in the EEA, you can also complain to the data protection authority where you live or work.</li>
     </ul>
     <p>To exercise any of these rights, email us at <a href="mailto:support@getoutmass.com">support@getoutmass.com</a>. We will respond within 30 days.</p>
+    <p><strong>If you received an email sent with OutMass.</strong> The person or organisation that sent it decides what happens to your data in their campaigns: they are its controller. Please contact them about it. If you write to us instead, we will pass your request on to them where we can tell who sent the email.</p>
+    <p>We are the controller of one thing about you: for each email sent to you, our audit log keeps a one-way hash of your address for 5 years, to answer abuse complaints and for legal defence (Section 8). You can write to us about it directly at <a href="mailto:support@getoutmass.com">support@getoutmass.com</a>, and we will answer you ourselves; you can also report an email sent with OutMass as spam or phishing there. If you give us your address, we can find its hash and tell you whether we hold it. We cannot delete it while it is needed to establish, exercise or defend legal claims (GDPR Art. 17(3)(e)).</p>
 
     <h2>10. Cookies</h2>
-    <p>The OutMass extension sets no cookies of its own. When you sign in, OutMass sets one cookie on api.getoutmass.com that ties the Microsoft sign-in window to your browser. It lasts 24 hours, holds a random value and nothing about you, and is not used for tracking.</p>
-    <p>Our website (landing page) may use minimal cookies for:</p>
-    <ul>
-      <li><strong>Essential cookies</strong> — Required for basic site functionality</li>
-      <li><strong>Analytics cookies</strong> — To understand how visitors use our site (optional, with consent)</li>
-    </ul>
-    <p>You can disable cookies in your browser settings at any time.</p>
+    <p>The OutMass extension sets no cookies of its own. When you sign in, our API (api.getoutmass.com) may set one cookie, named __Host-om_flow, that ties the Microsoft sign-in window to your browser. It lasts 24 hours, holds a random value and nothing about you, and is not used for tracking.</p>
+    <p>A second cookie, om_probe, exists only for our own sign-in tests. It is set only when a test request asks for it, which the extension does not do; it holds a random value and lasts 15 minutes.</p>
+    <p>Our website (getoutmass.com) sets no cookies. One page sends us something on its own: when your browser opens our uninstall page after you remove OutMass, the page tells our server that it was opened, with your browser string, the extension version, how far you had got with OutMass and the page language. We record this in PostHog with a random ID for that visit, not linked to any account. No other page of the site sends anything about you to us.</p>
 
     <h2>11. Data Security</h2>
-    <p>We implement appropriate technical and organizational measures to protect your data, including:</p>
+    <p>We protect your data with these measures:</p>
     <ul>
-      <li>Encrypted data transmission (HTTPS/TLS)</li>
-      <li>Secure OAuth token storage</li>
-      <li>Access controls and authentication</li>
-      <li>Regular security reviews</li>
+      <li>Encrypted connections (HTTPS/TLS) between the extension and our API, and between our servers and the APIs of our providers</li>
+      <li>Sign-in through Microsoft: we never see or store your Microsoft password</li>
+      <li>Only the company's director has access to our production systems</li>
+      <li>Daily database backups by our database provider, kept for 7 days</li>
+      <li>Microsoft tokens stored in our database, which our database provider encrypts at rest, and used only by our servers; we do not add a second layer of encryption to them</li>
+      <li>Row-level security on every table in our database; the browser extension holds no database key</li>
+      <li>Access to your data through our API only with a session token we signed for your account, valid for 24 hours</li>
+      <li>Keeping less: the personalised email for each recipient is not stored, reply detection keeps only whether and when someone replied, a nightly job removes recipients' IP addresses and browser strings once they are 30 days old, and audit-log IP addresses are shortened after 12 months</li>
+      <li>Notifications to our team that carry no email addresses and no text you wrote</li>
     </ul>
+    <p>The full list is in <a href="dpa.html#annex-2">Annex II of our Data Processing Agreement</a>.</p>
 
     <h2>12. International Data Transfers</h2>
-    <p>Your data may be processed in countries outside your country of residence. We ensure appropriate safeguards are in place for any international transfers in compliance with GDPR.</p>
+    <p>We are established in the United Kingdom, so the UK GDPR applies to all our processing, and every transfer we make out of the UK is a transfer under UK law. Our servers run in Railway's EU West region (Amsterdam, Netherlands). Our database (Supabase) and job queue (Upstash) are in AWS's Frankfurt region (Germany), and our analytics and error tracking (PostHog Cloud EU) in Frankfurt.</p>
+    <p>Personal data can come to us from the EEA because the European Commission has decided that the UK protects it adequately. The Commission renewed that decision on 19 December 2025, until 27 December 2031.</p>
+    <p>Some of our providers are based in, or process data in, the United States or other countries outside the UK and the EEA: Railway (which states that its own primary processing is in the United States), Cloudflare (a global network), Stripe, MailerSend (which uses EU data centres and may also process in the United States), GitHub, Anthropic and Telegram. Supabase and PostHog handle parts of their own processing outside the Frankfurt region. For a provider in the United States we rely on its certification under the UK Extension to the EU-U.S. Data Privacy Framework, where it is certified; otherwise, and for every other country, on the EU Standard Contractual Clauses with the UK International Data Transfer Addendum. Telegram offers no such terms. Our notifications there carry no email addresses and no text you wrote, but they do carry pseudonymous references (the domain of an email address, our account reference, and in some alerts the account's ID at Stripe or Microsoft), and these go to Telegram without a transfer safeguard. Our support email is forwarded by Cloudflare and kept in a Microsoft Outlook.com mailbox, under Microsoft's terms for personal accounts (Section 7). Our contract for that mailbox is with Microsoft Ireland Operations Limited. Microsoft may store and process the mail in the United States and other countries, and states that it complies with the UK Extension to the EU-U.S. Data Privacy Framework.</p>
+    <p>The safeguard for each provider that handles your recipients' data is on our <a href="subprocessors.html">Sub-processors</a> page.</p>
 
     <h2>13. Children's Privacy</h2>
     <p>OutMass is not intended for use by individuals under the age of 16. We do not knowingly collect personal data from children.</p>
@@ -228,6 +265,8 @@
     <p style="margin-top:8px;">
       <a href="terms.html">Terms of Service</a>
       <a href="privacy.html">Privacy Policy</a>
+      <a href="dpa.html" title="Data Processing Agreement">DPA</a>
+      <a href="subprocessors.html">Sub-processors</a>
       <a href="refund.html">Refund Policy</a>
       <a href="mailto:support@getoutmass.com">Contact</a>
     </p>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sub-processors — OutMass</title>
+  <meta name="description" content="Which providers OutMass uses to process personal data on behalf of its customers, where they process it, and the transfer safeguards. UK GDPR and EU GDPR details.">
+  <link rel="canonical" href="https://getoutmass.com/subprocessors.html">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; line-height: 1.8; }
+    a { color: #0078d4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+    nav { padding: 18px 0; border-bottom: 1px solid #e8e8e8; }
+    nav .inner { max-width: 1080px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 22px; font-weight: 700; color: #0078d4; }
+    .logo span { color: #1a1a2e; }
+
+    .content { padding: 48px 0 80px; }
+    .content h1 { font-size: 32px; margin-bottom: 8px; }
+    .content .updated { color: #888; font-size: 14px; margin-bottom: 36px; }
+    .content h2 { font-size: 20px; margin: 32px 0 12px; color: #1a1a2e; }
+    .content h3 { font-size: 17px; margin: 20px 0 8px; }
+    .content p, .content li { font-size: 15px; color: #444; margin-bottom: 12px; }
+    .content ul { margin-left: 24px; margin-bottom: 16px; }
+    .content table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    .content th, .content td { text-align: left; padding: 10px 12px; border: 1px solid #e0e0e0; font-size: 14px; }
+    .content th { background: #f8f9fb; font-weight: 600; }
+    .content .table-wrap { overflow-x: auto; }
+
+    footer { padding: 28px 0; border-top: 1px solid #e8e8e8; text-align: center; font-size: 14px; color: #888; }
+    footer a { color: #666; margin: 0 12px; white-space: nowrap; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a href="index.html" class="logo">Out<span>Mass</span></a>
+    <a href="index.html" style="font-size:15px;color:#444;">Home</a>
+  </div>
+</nav>
+
+<div class="content">
+  <div class="container">
+    <h1>Sub-processors</h1>
+    <p class="updated">Last updated: November 27, 2026</p>
+
+    <p>When you use OutMass, you bring in personal data about other people: your recipient lists, the content of your emails, and, on the Team plan, the addresses you add. You are the controller of that data, and Metis Information Technologies Ltd ("OutMass", "we") processes it for you under our <a href="dpa.html">Data Processing Agreement</a>. This page is <a href="dpa.html#annex-3">Annex III</a> of that agreement.</p>
+
+    <p>The companies below help us provide the Service and can receive that data, even if only by accident (for example inside an error report). Each is bound by a data processing agreement with us, except our support mailbox at Microsoft Outlook.com (the last row), which has none. Providers that only see our own data about you as an OutMass user, such as our payment provider, are listed in our <a href="privacy.html">Privacy Policy</a> instead.</p>
+
+    <h2>1. Our sub-processors</h2>
+    <p>We are established in the United Kingdom, so each transfer below starts from the UK. The last column gives the UK safeguard each provider's data processing agreement sets for it; for our support mailbox, which has none, what Microsoft itself states.</p>
+
+    <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Name and legal entity</th><th>Purpose</th><th>Personal data it handles</th><th>Location</th><th>Transfer mechanism</th></tr>
+      </thead>
+      <tbody>
+        <tr id="railway"><td><strong>Railway</strong><br>Railway Corporation</td><td>Hosting for our application servers (the API, the background worker and the scheduler) and their logs</td><td>All of the data you bring into OutMass while our servers process it. Server logs, which can include error details that contain some of it</td><td>Our servers run in Railway's EU West region (Amsterdam, Netherlands). Railway states that its own primary processing is in the United States</td><td>EU Standard Contractual Clauses (Modules 1, 2 and 3) with the UK Addendum (Railway's DPA)</td></tr>
+        <tr id="supabase"><td><strong>Supabase</strong><br>Supabase Pte. Ltd</td><td>Our database (PostgreSQL)</td><td>All of the data we store for you: recipient lists and their columns, email content, sending, open, click and reply results, your recipients' IP address and browser string (for 30 days), and Team addresses</td><td>AWS eu-central-1 (Frankfurt, Germany). Supabase says support access, telemetry and logs may be handled outside that region. Supabase Pte. Ltd is a Singapore company</td><td>EU Standard Contractual Clauses (Modules 2 and 3) with the UK Addendum</td></tr>
+        <tr id="cloudflare"><td><strong>Cloudflare</strong><br>Cloudflare, Inc.</td><td>Network in front of our API (api.getoutmass.com). It terminates the secure (TLS) connection and passes each request to our servers. It also forwards email sent to support@getoutmass.com to our support mailbox (Email Routing)</td><td>Everything sent to our API through it: the recipient lists and email content you send from the panel, and the requests made when your recipients open an email, click a link or unsubscribe, including their IP address and browser string. Requests to our fallback address go straight to Railway. Also what you put in an email to support@getoutmass.com, while it forwards it</td><td>Cloudflare's global network</td><td>The UK Extension to the EU-U.S. Data Privacy Framework; as fallback, EU Standard Contractual Clauses (Modules 2 and 3) with the UK Addendum</td></tr>
+        <tr id="upstash"><td><strong>Upstash</strong><br>Upstash, Inc.</td><td>Queue for scheduled and background jobs (Redis)</td><td>Record IDs in queued jobs, and job results. Our code puts no recipient addresses and no email content into the queue</td><td>AWS eu-central-1 (Frankfurt, Germany). Upstash, Inc. is a United States company</td><td>The UK Extension to the EU-U.S. Data Privacy Framework; as fallback, EU Standard Contractual Clauses (Modules 2 and 3) with the UK Addendum</td></tr>
+        <tr id="posthog"><td><strong>PostHog</strong><br>PostHog, Inc.</td><td>Error tracking</td><td>Error reports from the extension and our servers. An error message, or the address of the page that failed, can by accident include part of the data being processed, such as the ID of a recipient's record or a fragment of a database row</td><td>PostHog Cloud EU (Frankfurt, Germany). PostHog relies on Standard Contractual Clauses for transfers to its environment in the United States</td><td>EU Standard Contractual Clauses with the UK Addendum (in PostHog's DPA)</td></tr>
+        <tr id="mailersend"><td><strong>MailerSend</strong><br>MailerSend, Inc.</td><td>Email to you about your account and your campaigns</td><td>The name of a campaign, when we email you about it (for example a campaign that has stopped sending or is on hold)</td><td>Google data centres in the EU (Belgium). MailerSend may also process in the United States</td><td>EU Standard Contractual Clauses with the UK Addendum</td></tr>
+        <tr id="anthropic"><td><strong>Anthropic</strong><br>Anthropic Ireland, Limited</td><td>The AI email writer (Pro plan only)</td><td>The prompt you type and the text it writes, which can become your email content, sent with your sender name, position and company. No recipient list data. Anthropic deletes these within 30 days, except where it must keep them longer (for example to enforce its usage policy), and does not use them for training by default</td><td>United States</td><td>EU Standard Contractual Clauses (Modules 2 and 3) with the UK Addendum</td></tr>
+        <tr id="outlook"><td><strong>Microsoft Outlook.com</strong><br>Microsoft Ireland Operations Limited</td><td>Our support mailbox only. Email sent to support@getoutmass.com is kept there</td><td>Only what you put in an email to us, and what we send back: for example the address of a person you ask us to erase, or the copy of your data you ask for. Please send only what a request needs, and never a recipient list</td><td>Microsoft states that it may store and process this mail in the United States and other countries where it operates</td><td>None agreed with us: it is a Microsoft account of the kind made for individuals, which comes with no data processing agreement. Microsoft states that it complies with the UK Extension to the EU-U.S. Data Privacy Framework</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2 id="theirs">2. Their sub-processors</h2>
+    <p>Our sub-processors use other companies in turn. Those are governed by each sub-processor's own data processing agreement with us, including its own rules for announcing changes; for our support mailbox, by Microsoft's own privacy statement. Their lists are here:</p>
+    <ul>
+      <li>Railway: <a href="https://trust.railway.com/item/subprocessors">trust.railway.com</a></li>
+      <li>Supabase: <a href="https://supabase.com/legal/customer-resources/subprocessor-list">supabase.com</a></li>
+      <li>Cloudflare: <a href="https://www.cloudflare.com/gdpr/subprocessors/">cloudflare.com</a></li>
+      <li>Upstash: <a href="https://trust.upstash.com/subprocessors">trust.upstash.com</a></li>
+      <li>PostHog: <a href="https://posthog.com/subprocessors">posthog.com</a></li>
+      <li>MailerSend: <a href="https://www.mailersend.com/legal/data-processing-addendum">mailersend.com</a> (Annex 4)</li>
+      <li>Anthropic: <a href="https://trust.anthropic.com/subprocessors">trust.anthropic.com</a></li>
+      <li>Microsoft Outlook.com: <a href="https://www.microsoft.com/en-gb/privacy/privacystatement">microsoft.com</a> (privacy statement; there is no agreement with us)</li>
+    </ul>
+
+    <h2 id="microsoft">3. Microsoft: your mailbox provider</h2>
+    <p>Microsoft is on this list only for our support mailbox. For the email you send with OutMass, Microsoft is not our sub-processor: it is your own mailbox provider.</p>
+    <p>OutMass sends your emails through Microsoft Graph, from your own Microsoft account, with the permissions you grant when you sign in. Microsoft handles that mail under your own agreement with Microsoft (for example Microsoft 365 or Outlook.com), as it handles any other mail you send. A copy of each email sits in your Sent Items. If you turn on reply detection, we read the sender and time of messages in your Inbox; if you attach OneDrive files, we create view links in your own OneDrive.</p>
+    <p>Our access to Microsoft Graph is governed by the Microsoft APIs Terms of Use, which state that they create no processor relationship between Microsoft and us. Under those terms we must report to Microsoft a security incident involving data we obtained through its APIs.</p>
+
+    <h2 id="changes">4. Changes to this list</h2>
+    <p>At least 30 days before a new sub-processor starts processing your data, we update this page and email the owner of every Team plan and every customer who has asked to be told. To be told, email <a href="mailto:support@getoutmass.com">support@getoutmass.com</a>.</p>
+    <p>You can object before the change takes effect, by email to the same address. If we cannot resolve your objection, you may end your subscription, and we refund the prepaid fees for the rest of your billing period. <a href="dpa.html#subprocessors">Section 8 of the Data Processing Agreement</a> sets this out.</p>
+    <p>If we must replace a sub-processor urgently to keep the Service secure or running, we tell you as soon as we can. You may then object within 30 days after we tell you. If we cannot resolve your objection, you may end your subscription, and we refund the prepaid fees for the rest of your billing period.</p>
+    <p>The 30 days apply to our own sub-processors on this page. Changes among their sub-processors follow each sub-processor's own data processing agreement or, for our support mailbox, Microsoft's own privacy statement.</p>
+
+    <h2>5. Contact</h2>
+    <p>Questions about this list:<br>
+    <strong>Email:</strong> <a href="mailto:support@getoutmass.com">support@getoutmass.com</a><br>
+    <strong>Company:</strong> Metis Information Technologies Ltd</p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 OutMass (Metis Information Technologies Ltd). All rights reserved.</p>
+    <p style="margin-top:8px;">
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="dpa.html" title="Data Processing Agreement">DPA</a>
+      <a href="subprocessors.html">Sub-processors</a>
+      <a href="refund.html">Refund Policy</a>
+      <a href="mailto:support@getoutmass.com">Contact</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

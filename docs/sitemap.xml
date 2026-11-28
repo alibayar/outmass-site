@@ -29,6 +29,18 @@
   </url>
 
   <url>
+    <loc>https://getoutmass.com/dpa.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://getoutmass.com/subprocessors.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
     <loc>https://getoutmass.com/refund.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>

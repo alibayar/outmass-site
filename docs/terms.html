@@ -24,9 +24,10 @@
     .content h2 { font-size: 20px; margin: 32px 0 12px; color: #1a1a2e; }
     .content p, .content li { font-size: 15px; color: #444; margin-bottom: 12px; }
     .content ul { margin-left: 24px; margin-bottom: 16px; }
+    .content .table-wrap { overflow-x: auto; }
 
     footer { padding: 28px 0; border-top: 1px solid #e8e8e8; text-align: center; font-size: 14px; color: #888; }
-    footer a { color: #666; margin: 0 12px; }
+    footer a { color: #666; margin: 0 12px; white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -41,7 +42,7 @@
 <div class="content">
   <div class="container">
     <h1>Terms of Service</h1>
-    <p class="updated">Last updated: September 15, 2026</p>
+    <p class="updated">Last updated: November 27, 2026</p>
 
     <h2>1. Agreement to Terms</h2>
     <p>By accessing or using the OutMass Chrome extension and related services ("Service"), operated by Metis Information Technologies Ltd ("Company", "we", "us"), you agree to be bound by these Terms of Service. If you do not agree, do not use the Service.</p>
@@ -51,6 +52,7 @@
 
     <h2>3. Account Registration</h2>
     <p>To use OutMass, you must authenticate with your Microsoft account via OAuth 2.0. You are responsible for maintaining the security of your account credentials and for all activities under your account.</p>
+    <p><strong>Team plan.</strong> If you own a Team, you may add only people you are authorised to add, and you must tell each person you add that you have given us their email address and why. We do not email the people you add to tell them they were added; the panel reminds you to tell them. If an address you add already belongs to an OutMass account, that account may be linked to your Team. You are responsible for having that authority and for telling them. For the addresses you add, you are the controller and we are your processor, as our <a href="dpa.html#roles">Data Processing Agreement</a> sets out.</p>
 
     <h2>4. Acceptable Use</h2>
     <p>You agree to use the Service only for lawful purposes. The following activities are strictly prohibited:</p>
@@ -84,8 +86,9 @@
     <h2>8. Intellectual Property</h2>
     <p>The Service, including all code, design, and content, is owned by Metis Information Technologies Ltd and protected by intellectual property laws. You are granted a limited, non-exclusive, non-transferable license to use the Service for its intended purpose.</p>
 
-    <h2>9. Privacy</h2>
+    <h2>9. Privacy and Data Processing</h2>
     <p>Your use of the Service is also governed by our <a href="privacy.html">Privacy Policy</a>, which describes how we collect, use, and protect your data.</p>
+    <p>If you use the Service to process personal data about other people — for example a recipient list, the content of your emails, or the addresses you add to a Team — our <a href="dpa.html">Data Processing Agreement</a> forms part of these Terms and applies to that processing. Our <a href="subprocessors.html">Sub-processors</a> page lists the providers we use for it. A signed copy of the Data Processing Agreement is available on request at <a href="mailto:support@getoutmass.com">support@getoutmass.com</a>.</p>
 
     <h2>10. Microsoft Graph API and Platform Limits</h2>
     <p>OutMass sends emails through Microsoft Graph API using your own Microsoft account. To send your campaigns, we store the subject, body and recipient list of each campaign you create, as described in our <a href="privacy.html">Privacy Policy</a>. You are responsible for complying with Microsoft's terms of service when using Outlook.</p>
@@ -105,7 +108,7 @@
     <p>To the maximum extent permitted by law, Metis Information Technologies Ltd shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Service. Our total liability shall not exceed the amount you paid us in the 12 months preceding the claim.</p>
 
     <h2>13. Termination</h2>
-    <p>We may suspend or terminate your access to the Service at any time for violation of these terms. You may delete your account at any time directly from the OutMass sidebar (<em>Account tab → Danger Zone → Delete my account</em>), or by contacting us. Upon termination, your personal data will be deleted in accordance with our Privacy Policy; an anonymised audit record is retained for legal and fraud-prevention purposes as described in Section 8 of that policy.</p>
+    <p>We may suspend or terminate your access to the Service at any time for violation of these terms. You may delete your account directly from the OutMass sidebar (<em>Account tab → Danger Zone → Delete my account</em>) once any paid subscription, and any Team you own, has ended: cancel it first in the Account tab (<em>Manage Subscription</em>; for a Team, <em>Change seats or billing</em>), and delete the account when the paid period is over. You may also ask us to delete it at any time by contacting us. Upon termination, your personal data will be deleted in accordance with our Privacy Policy; Sections 8 and 9 of that policy list the records we keep, such as the audit log, and why.</p>
     <p>Deleting the OutMass extension from Chrome does <strong>not</strong> automatically cancel any paid subscription. To end billing, cancel your subscription via <em>Manage Subscription</em> before or after extension removal.</p>
 
     <h2>14. Changes to Terms</h2>
@@ -129,6 +132,8 @@
     <p style="margin-top:8px;">
       <a href="terms.html">Terms of Service</a>
       <a href="privacy.html">Privacy Policy</a>
+      <a href="dpa.html" title="Data Processing Agreement">DPA</a>
+      <a href="subprocessors.html">Sub-processors</a>
       <a href="refund.html">Refund Policy</a>
       <a href="mailto:support@getoutmass.com">Contact</a>
     </p>
