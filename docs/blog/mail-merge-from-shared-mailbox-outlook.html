@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Send a Mail Merge From a Shared Mailbox or Team Address in Outlook (2026) — OutMass</title>
+  <meta name="description" content="Send a mail merge from info@ or another team address in Outlook: how to tell a shared mailbox from a regular one, and what works for each.">
+  <meta property="og:title" content="How to Send a Mail Merge From a Shared Mailbox or Team Address in Outlook (2026)">
+  <meta property="og:description" content="Send a mail merge from info@ or another team address in Outlook: how to tell a shared mailbox from a regular one, and what works for each.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://getoutmass.com/blog/mail-merge-from-shared-mailbox-outlook.html">
+  <link rel="canonical" href="https://getoutmass.com/blog/mail-merge-from-shared-mailbox-outlook.html">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Send a Mail Merge From a Shared Mailbox or Team Address in Outlook (2026)",
+    "description": "Send a mail merge from info@ or another team address in Outlook: how to tell a shared mailbox from a regular one, and what works for each.",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "author": {
+      "@type": "Organization",
+      "name": "OutMass"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "OutMass"
+    },
+    "mainEntityOfPage": "https://getoutmass.com/blog/mail-merge-from-shared-mailbox-outlook.html"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can OutMass send from a shared mailbox that has no sign-in of its own?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not today. OutMass sends from the Microsoft account you sign in with. If the address has its own sign-in, sign in to OutMass with it and the campaign goes out from that address."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I ask IT for the shared mailbox's password?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Microsoft says a shared mailbox is not meant for direct sign-in and that its account should stay blocked. If your team needs an address people sign in to, ask for a regular mailbox instead. Microsoft describes how an administrator can turn a shared mailbox back into one; it needs a license."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will recipients see my own address?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. When you sign in to OutMass with the team address, that address is the sender. Your own address is not in the message unless you write it there."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does my paid OutMass plan cover the team address too?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not by itself. Each address you sign in with is its own OutMass account, with its own plan, monthly emails, campaigns, templates and settings. A new address starts on Free, with 250 emails a month."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1a1a2e; line-height: 1.75; }
+    a { color: #0078d4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    nav { padding: 18px 0; border-bottom: 1px solid #e8e8e8; }
+    nav .inner { max-width: 1080px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 22px; font-weight: 700; color: #0078d4; }
+    .logo span { color: #1a1a2e; }
+    .nav-links { display: flex; gap: 22px; font-size: 15px; color: #444; }
+    .content { padding: 48px 0 80px; }
+    .content h1 { font-size: 34px; line-height: 1.25; margin-bottom: 12px; letter-spacing: -0.3px; }
+    .content .meta { color: #888; font-size: 14px; margin-bottom: 36px; }
+    .content h2 { font-size: 22px; margin: 40px 0 14px; color: #1a1a2e; line-height: 1.35; }
+    .content h3 { font-size: 17px; margin: 26px 0 10px; color: #1a1a2e; }
+    .content p, .content li { font-size: 16px; color: #333; margin-bottom: 14px; }
+    .content ul, .content ol { margin: 0 0 18px 24px; }
+    .content li { margin-bottom: 6px; }
+    .content code { background: #f3f2f1; padding: 1px 6px; border-radius: 3px; font-size: 14px; }
+    .table-wrap { overflow-x: auto; }
+    .content table { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 15px; }
+    .content th, .content td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #edebe9; vertical-align: top; }
+    .content th { background: #f9f9fa; font-weight: 600; }
+    .highlight { background: #f0f7ff; border-left: 4px solid #0078d4; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 22px 0; }
+    .highlight p:last-child { margin-bottom: 0; }
+    .cta { margin: 40px 0 16px; padding: 28px 24px; background: #f0f7ff; border-radius: 12px; text-align: center; }
+    .cta h3 { margin: 0 0 8px; font-size: 20px; }
+    .cta p { margin: 0 0 16px; color: #444; }
+    .cta-button { display: inline-block; background: #0078d4; color: #fff; padding: 12px 24px; border-radius: 8px; font-weight: 600; transition: background 0.15s; }
+    .cta-button:hover { background: #005ea6; text-decoration: none; }
+    .updated-note { color: #888; font-size: 13px; font-style: italic; margin-top: 28px; }
+    footer { padding: 28px 0; border-top: 1px solid #e8e8e8; text-align: center; font-size: 14px; color: #888; }
+    footer a { color: #666; margin: 0 12px; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a href="../index.html" class="logo">Out<span>Mass</span></a>
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <a href="../pricing.html">Pricing</a>
+      <a href="index.html">Blog</a>
+    </div>
+  </div>
+</nav>
+
+<div class="content">
+  <div class="container">
+    <h1>How to Send a Mail Merge From a Shared Mailbox or Team Address in Outlook (2026)</h1>
+    <p class="meta">Published December 16, 2026 · 4 min read</p>
+
+    <p>You want the campaign to come from info@, events@ or billing@, not from the person who happens to build it. What you can do depends on one thing: whether that address has its own sign-in.</p>
+
+    <div class="highlight">
+      <p><strong>Short version.</strong> If people sign in to the address with its own password, sign in to OutMass with that address and send as usual. If it is a shared mailbox that opens from your own account, OutMass cannot send from it yet; Word's mail merge with classic Outlook can.</p>
+    </div>
+
+    <h2 id="which">Which kind do you have?</h2>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">How you open it</th><th scope="col">What it is</th><th scope="col">What works</th></tr></thead>
+        <tbody>
+          <tr><td>You sign in with the address and its own password</td><td>A regular mailbox that a team uses</td><td><a href="#own-sign-in">OutMass, in Outlook on the web</a></td></tr>
+          <tr><td>It appears under your own mailbox, or you open it with <strong>Open another mailbox</strong>, and you were never given a password</td><td>A Microsoft 365 shared mailbox</td><td><a href="#no-sign-in">Word's mail merge with classic Outlook</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="own-sign-in">The address has its own sign-in: use OutMass</h2>
+
+    <p>OutMass is a Chrome and Edge extension for Outlook on the web. It sends from the Microsoft account you sign in to OutMass with, and that does not have to be the mailbox you have open in Outlook.</p>
+
+    <ol>
+      <li>Open Outlook on the web and open OutMass.</li>
+      <li>Above the Send button, next to <strong>Sending as</strong>, choose <strong>Change</strong>.</li>
+      <li>In the Microsoft window, choose to use another account and sign in with the team address. The first time, Microsoft asks for permission; in some organizations an administrator has to approve it.</li>
+      <li>Check that <strong>Sending as</strong> now shows the team address.</li>
+      <li>Run a <strong>Test Send</strong>. It arrives in the team address's inbox, the way recipients will see it.</li>
+      <li>Send. To go back to your own address, choose <strong>Change</strong> again.</li>
+    </ol>
+
+    <p>Recipients see the team address as the sender, replies come back to it, and each message is saved in its Sent Items, where the whole team can find it.</p>
+
+    <p>The team address is an OutMass account of its own, with its own plan, monthly emails, campaigns, templates and settings. It starts on Free, with 250 emails a month, even if your own address has a paid plan. Plans are on the <a href="../pricing.html">pricing page</a>.</p>
+
+    <div class="cta">
+      <h3>Try OutMass — free up to 250 emails/month</h3>
+      <p>A separate, personalized message for every person on your CSV, sent from the address you sign in with.</p>
+      <a class="cta-button" href="https://chromewebstore.google.com/detail/outmass/adcfddainnkjomddlappnnbeomhlcbmm">Install OutMass</a>
+      <div style="margin-top:12px;font-size:13px;"><a href="https://microsoftedge.microsoft.com/addons/detail/nfgnhhdeninjmnpfbhnggknimhejbelc">Also available for Microsoft Edge →</a></div>
+    </div>
+
+    <h2 id="no-sign-in">It is a shared mailbox with no sign-in</h2>
+
+    <p>OutMass cannot send from it yet. Please do not work around that by asking for the mailbox's password: Microsoft says a shared mailbox <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/email/about-shared-mailboxes">is not intended for direct sign-in</a> and tells administrators to keep sign-in blocked.</p>
+
+    <p>These work. For the first two, your administrator has to give you permission to send from the mailbox:</p>
+
+    <ul>
+      <li><strong>A personalized merge:</strong> Word's mail merge with classic Outlook. <a href="https://it.osu.edu/microsoft-365/outlook/steps-for-a-mail-merge-using-a-shared-mailbox">Ohio State University's steps</a> are to add the shared mailbox to Outlook, make it the default mail account, run the merge in Word, and change the default back afterwards. How the Word side works is in <a href="mail-merge-in-outlook.html">mail merge in Outlook, the native way</a>.</li>
+      <li><strong>A few messages by hand:</strong> in Outlook on the web, start a new mail, turn on <strong>Show From</strong> and put the shared address in From. <a href="https://support.microsoft.com/en-us/office/open-and-use-a-shared-mailbox-in-outlook-on-the-web-98b5a90d-4e38-415d-a030-f09a4cd28207">Microsoft's instructions</a> say recipients then see only the shared address.</li>
+      <li><strong>If your team sends campaigns often:</strong> ask IT whether the address should be a regular mailbox. Microsoft describes how an administrator can <a href="https://learn.microsoft.com/en-us/microsoft-365/admin/email/convert-user-mailbox-to-shared-mailbox">turn a shared mailbox back into a user mailbox</a>: assign a license and reset the password. After that it has its own sign-in, and the steps above work.</li>
+    </ul>
+
+    <p>Do you need OutMass to send from a shared mailbox? <a href="mailto:support@getoutmass.com?subject=Shared%20mailbox">Tell us</a>. It helps us decide what to build next.</p>
+
+    <h2 id="faq">Questions people actually ask</h2>
+
+    <h3>Can OutMass send from a shared mailbox that has no sign-in of its own?</h3>
+    <p>Not today. OutMass sends from the Microsoft account you sign in with. If the address has its own sign-in, sign in to OutMass with it and the campaign goes out from that address.</p>
+
+    <h3>Should I ask IT for the shared mailbox's password?</h3>
+    <p>No. Microsoft says a shared mailbox is not meant for direct sign-in and that its account should stay blocked. If your team needs an address people sign in to, ask for a regular mailbox instead. Microsoft describes how an administrator can turn a shared mailbox back into one; it needs a license.</p>
+
+    <h3>Will recipients see my own address?</h3>
+    <p>No. When you sign in to OutMass with the team address, that address is the sender. Your own address is not in the message unless you write it there.</p>
+
+    <h3>Does my paid OutMass plan cover the team address too?</h3>
+    <p>Not by itself. Each address you sign in with is its own OutMass account, with its own plan, monthly emails, campaigns, templates and settings. A new address starts on Free, with 250 emails a month.</p>
+
+    <p class="updated-note">Published December 16, 2026 &mdash; checked against Microsoft's documentation on 15 December 2026.</p>
+
+  </div>
+</div>
+
+<footer>
+  <a href="../index.html">Home</a>
+  <a href="../pricing.html">Pricing</a>
+  <a href="index.html">Blog</a>
+  <a href="../privacy.html">Privacy</a>
+  <a href="../terms.html">Terms</a>
+</footer>
+
+</body>
+</html>
