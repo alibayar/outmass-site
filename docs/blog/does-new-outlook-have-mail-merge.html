@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Does the New Outlook Have Mail Merge? The 2026 Answer — OutMass</title>
-  <meta name="description" content="New Outlook can't run Word's mail merge. Here's what it does do today, why yours broke, and where Microsoft's Mail Merge (Advanced) stands on the roadmap.">
+  <meta name="description" content="New Outlook can't run Word's mail merge. Classic Outlook can, and it is now supported until at least 2035. What works today and what Microsoft plans.">
   <meta property="og:title" content="Does the New Outlook Have Mail Merge? The 2026 Answer">
   <meta property="og:description" content="New Outlook can't run Word's mail merge. What it does do today, why yours broke, and where Mail Merge (Advanced) stands on Microsoft's roadmap.">
   <meta property="og:type" content="article">
@@ -18,7 +18,7 @@
     "headline": "Does the New Outlook Have Mail Merge? What Works Today",
     "description": "What mail merge in new Outlook and Outlook on the web can actually do today, why Word mail merge stopped working after the upgrade, and where Microsoft's Mail Merge (Advanced) stands on the roadmap.",
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-29",
+    "dateModified": "2026-12-17",
     "author": {"@type": "Organization", "name": "OutMass"},
     "publisher": {"@type": "Organization", "name": "OutMass"},
     "mainEntityOfPage": "https://getoutmass.com/blog/does-new-outlook-have-mail-merge.html"
@@ -37,7 +37,12 @@
       {
         "@type": "Question",
         "name": "Is mail merge being removed from Outlook permanently?",
-        "acceptedAnswer": {"@type": "Answer", "text": "There is no Microsoft statement saying that. Classic Outlook still lists mail merge as available, and the roadmap has an item explicitly about extending the new Outlook version rather than retiring it."}
+        "acceptedAnswer": {"@type": "Answer", "text": "There is no Microsoft statement saying that. Classic Outlook still lists mail merge as available, and Microsoft supports classic Outlook for Windows until at least 2035. The roadmap also has an item explicitly about extending the new Outlook version rather than retiring it."}
+      },
+      {
+        "@type": "Question",
+        "name": "How long will classic Outlook be supported?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Until at least 2035. Microsoft moved the date from 2029 in a notice to administrators on 16 December 2026. The same notice cancels the automatic switch to new Outlook that was planned for March 2027."}
       },
       {
         "@type": "Question",
@@ -110,14 +115,14 @@
 <div class="content">
   <div class="container">
     <h1>Does the New Outlook Have Mail Merge? What Works Today</h1>
-    <p class="meta">Published August 24, 2026 · 8 min read</p>
+    <p class="meta">Published August 24, 2026 · updated December 17, 2026 · 9 min read</p>
 
     <p>Every answer you find to this question disagrees with the last one. Some pages say mail merge is gone from Outlook, some say it arrived in 2025, some say it lands "early 2026." Meanwhile people whose merges worked last month are watching Word open a copy of Outlook they no longer have.</p>
 
     <p>So this page does something simple: it separates what ships today from what is on the roadmap, and it cites Microsoft for both.</p>
 
     <div class="highlight">
-      <p><strong>Short version.</strong> Classic Outlook for Windows still does full Word-driven mail merge. New Outlook and Outlook on the web have a <em>basic</em> mail merge that gives each recipient their own copy of the message, and Word-driven merge does not work there at all. The personalized version — Microsoft calls it <strong>Mail Merge (Advanced)</strong> — is roadmap item 423047. Its listed dates were preview in August 2026 and general availability in September 2026; on 10 October 2026 the entry still says "In development," so the September date has passed with no rollout listed.</p>
+      <p><strong>Short version.</strong> Classic Outlook for Windows still does full Word-driven mail merge, and that version of Outlook is now supported <a href="#classic-2035">until at least 2035</a>. New Outlook and Outlook on the web have a <em>basic</em> mail merge that gives each recipient their own copy of the message, and Word-driven merge does not work there at all. The personalized version — Microsoft calls it <strong>Mail Merge (Advanced)</strong> — is roadmap item 423047. Its listed dates were preview in August 2026 and general availability in September 2026; on 17 December 2026 the entry still says "In development," so the September date has passed with no rollout listed.</p>
     </div>
 
     <h2 id="why-it-broke">Why your Word mail merge stopped working</h2>
@@ -127,6 +132,20 @@
     <p>Nothing is wrong with your Word document or your Excel list. If you need Word-driven merge back today, the workaround given in that thread is to switch the <strong>Try the new Outlook</strong> toggle off and run the merge from classic Outlook.</p>
 
     <p>Microsoft's own <a href="https://support.microsoft.com/en-us/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook">feature comparison between new Outlook and classic Outlook</a> puts it in one line: mail merge is <em>Available</em> in classic Outlook and <em>Partially Available</em> in new Outlook — and the link on that row points straight at the roadmap item below.</p>
+
+    <h2 id="classic-2035">Classic Outlook is now supported until at least 2035</h2>
+
+    <p>On 16 December 2026 Microsoft sent a notice to Microsoft 365 administrators, number MC1594989. Only administrators can open the original, so this link goes to <a href="https://mc.merill.net/message/MC1594989">a public copy</a>. It says:</p>
+
+    <ul>
+      <li><strong>Longer support.</strong> Classic Outlook for Windows stays supported until at least 2035. The earlier date was 2029.</li>
+      <li><strong>No automatic switch.</strong> Microsoft no longer plans to switch customers to new Outlook automatically in March 2027. Administrators decide when their organization moves.</li>
+      <li><strong>Both apps side by side.</strong> From January 2027, administrators can replace the <strong>Try the new Outlook</strong> toggle with a button that opens new Outlook and leaves classic Outlook running.</li>
+    </ul>
+
+    <p>If you merge from Word through classic Outlook, you can keep doing it: there is no 2027 or 2029 deadline any more. Two limits to know about. The notice does not mention mail merge, so this is our reading of it. And your organization can still move you to new Outlook on its own schedule, and Word's merge does not work there.</p>
+
+    <p>Microsoft's public <a href="https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability">page about the move to new Outlook</a> still showed the old dates on 17 December 2026. The notice says the public pages will be updated from early January 2027.</p>
 
     <h2 id="today">What mail merge in new Outlook does today</h2>
 
@@ -142,7 +161,7 @@
       <p>"Mail Merge (Basic) will be improved upon to allow fields to be replaced by values per email address. When Mail Merge (Advanced) is launched, not only will every recipient receive their own email with only their email address in the recipients list, but the emails can further be personalized to include content such as their name."</p>
     </div>
 
-    <p>Current state of that entry, checked on 10 October 2026: status <strong>In development</strong>, preview <strong>August 2026</strong>, general availability <strong>September 2026</strong> (a date that has now passed), last modified 29 May 2026. Platforms named are Outlook on the web and new Outlook for Windows.</p>
+    <p>Current state of that entry, checked on 17 December 2026: status <strong>In development</strong>, preview <strong>August 2026</strong>, general availability <strong>September 2026</strong> (a date that has now passed), last modified 29 May 2026. Platforms named are Outlook on the web and new Outlook for Windows.</p>
 
     <p>Treat those dates as a plan, not a promise. The entry has been revised more than once since it appeared, and a good deal of the coverage you will find still quotes earlier dates that have already come and gone. We re-check the roadmap rather than repeat an old article, and we date this page when we do.</p>
 
@@ -188,7 +207,7 @@
       <table>
         <thead><tr><th scope="col">If you…</th><th scope="col">Do this</th></tr></thead>
         <tbody>
-          <tr><td>Use classic Outlook and just want the old merge</td><td>Nothing changed. Word + Excel still works — <a href="mail-merge-in-outlook.html">step-by-step here</a>.</td></tr>
+          <tr><td>Use classic Outlook and just want the old merge</td><td>Nothing changed. Word + Excel still works, and classic Outlook is supported until at least 2035 — <a href="mail-merge-in-outlook.html">step-by-step here</a>.</td></tr>
           <tr><td>Got moved to new Outlook and your merge broke</td><td>Turn off "Try the new Outlook" to get classic back, or run the merge in Outlook on the web with a tool that does not need MAPI.</td></tr>
           <tr><td>Only need everyone to get their own copy, no personalization</td><td>Mail Merge (Basic) in new Outlook and Outlook on the web already does that (<a href="send-mass-email-individually-outlook.html">how</a>).</td></tr>
           <tr><td>Need names, fields, tracking, follow-ups or reports</td><td>Tracking, follow-ups and reports are not built into any Outlook, and names and fields need Word's merge in classic Outlook — <a href="#where-outmass-fits">here is what we built for it</a>.</td></tr>
@@ -219,7 +238,10 @@
     <p>No. Word's merge needs MAPI, which only classic Outlook for Windows provides. Word will try to launch classic Outlook when you start the merge; if you no longer have it, the merge cannot complete.</p>
 
     <h3>Is mail merge being removed from Outlook permanently?</h3>
-    <p>There is no Microsoft statement saying that. Classic Outlook still lists mail merge as available, and the roadmap has an item explicitly about extending the new Outlook version rather than retiring it.</p>
+    <p>There is no Microsoft statement saying that. Classic Outlook still lists mail merge as available, and Microsoft supports classic Outlook for Windows until at least 2035. The roadmap also has an item explicitly about extending the new Outlook version rather than retiring it.</p>
+
+    <h3>How long will classic Outlook be supported?</h3>
+    <p>Until at least 2035. Microsoft moved the date from 2029 in a notice to administrators on 16 December 2026. The same notice cancels the automatic switch to new Outlook that was planned for March 2027.</p>
 
     <h3>I can see a mail merge option in new Outlook but it will not send. What is wrong?</h3>
     <p>The basic version has been reported to fail in some tenants and configurations, and Microsoft's own community threads carry those reports. If it will not send for you, the reliable routes today are classic Outlook for a Word merge, or a tool that sends through Graph from Outlook on the web.</p>
@@ -230,7 +252,7 @@
     <h3>Why were my mail merge emails not received?</h3>
     <p>The usual culprits are Microsoft's sending limits — messages held back once you pass 30 a minute, or a daily recipient ceiling reached after a big send — or a large identical send being filtered. Sending at a controlled pace from your own mailbox, with an unsubscribe link and a clean list, is what keeps that from happening.</p>
 
-    <p class="updated-note">This page tracks Microsoft 365 roadmap item 423047. Roadmap state last checked 10 October 2026 (status "In development"; the listed GA, September 2026, has passed). Dates on that item have changed before; we re-check it rather than quoting an old article. Updated October 29, 2026: follow-ups and A/B test winners from a personal Outlook.com account now use the gentler pace too. Updated October 11, 2026: which sends the slower personal-account pace covers.</p>
+    <p class="updated-note">This page tracks Microsoft 365 roadmap item 423047. Roadmap state last checked 17 December 2026 (status "In development"; the listed GA, September 2026, has passed). Dates on that item have changed before; we re-check it rather than quoting an old article. Updated December 17, 2026: classic Outlook is supported until at least 2035. Updated October 29, 2026: follow-ups and A/B test winners from a personal Outlook.com account now use the gentler pace too. Updated October 11, 2026: which sends the slower personal-account pace covers.</p>
 
   </div>
 </div>
